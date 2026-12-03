@@ -1,7 +1,15 @@
 {
   "schema_version": "1.0",
-  "latest_market_date": "2026-12-01",
+  "latest_market_date": "2026-12-02",
   "sessions": [
+    {
+      "market_date": "2026-12-02",
+      "scan_datetime": "2026-12-03T12:25:02.505376+11:00",
+      "stocks_scanned": 493,
+      "fresh": 493,
+      "stale": 0,
+      "failed": 8
+    },
     {
       "market_date": "2026-12-01",
       "scan_datetime": "2026-12-02T12:25:02.229489+11:00",
