@@ -8,8 +8,8 @@
     "risk_filter": "1.0"
   },
   "scan": {
-    "scan_date": "2027-01-01",
-    "scan_datetime": "2027-01-01T12:25:01.943533+11:00",
+    "scan_date": "2027-01-02",
+    "scan_datetime": "2027-01-02T12:25:02.470133+11:00",
     "scan_timezone": "Australia/Sydney",
     "market_date": "2026-12-31",
     "daily_snapshot": {
